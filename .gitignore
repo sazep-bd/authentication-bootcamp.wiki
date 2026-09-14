@@ -1,0 +1,29 @@
+# Dependencies — never commit these anywhere in the repo
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+build/
+
+# Env files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS cruft
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Lockfiles from students installing per-exercise (starter code stays lock-free)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript/Next build info
+*.tsbuildinfo
+next-env.d.ts.timestamp
